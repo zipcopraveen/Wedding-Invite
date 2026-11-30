@@ -71,6 +71,7 @@
     if (diff <= 0) {
       setAll(0, 0, 0, 0);
       root.dataset.state = "done";
+      if (title) title.textContent = "The celebration has begun";   // ← add this
       if (note) note.textContent = "The celebrations have begun. Thank you for being with us.";
       clearInterval(timer);
       return;
