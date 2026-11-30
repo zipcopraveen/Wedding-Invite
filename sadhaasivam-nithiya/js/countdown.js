@@ -71,6 +71,8 @@
     if (diff <= 0) {
       setAll(0, 0, 0, 0);
       root.dataset.state = "done";
+      const section = root.closest(".countdown");
+      if (section) section.classList.add("countdown--done");
       if (title) title.textContent = "The celebration has begun";
       if (note) note.textContent = "Thank you for being with us.";
       clearInterval(timer);
