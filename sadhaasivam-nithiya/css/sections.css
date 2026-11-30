@@ -829,3 +829,13 @@
   color: var(--name-ink);
 }
 .footer__name--2 { justify-self: end; }
+
+/* After the event starts: no timer, just the heading and a thank-you, centred */
+.countdown--done .cd,
+.countdown--done .countdown__sub { display: none; }
+.countdown--done .countdown__grid { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+.countdown--done .countdown__head { text-align: center; justify-items: center; width: 100%; }
+@media (min-width: 60rem) {
+  .countdown--done .countdown__head h2 { font-size: var(--step-2); }
+}
+.countdown--done .countdown__note { max-width: none; }
