@@ -12,6 +12,7 @@
   const root = document.getElementById("cd");
   const note = document.getElementById("cd-note");
   const live = document.getElementById("cd-sr");
+  const title = document.getElementById("cd-title");   // ← add this
   if (!root) return;
 
   const target = U.istToUTCDate(cfg.reception.datetimeIST);
